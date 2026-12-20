@@ -14,3 +14,7 @@ Created with Grok (xAI) — December 2026
 MIT License — see [LICENSE](LICENSE)
 
 ## Structure
+
+## How to Use
+
+Place the `Learn-any-repo` folder into a compatible Grok skills directory, or adapt it for other agent frameworks that support similar skill formats.
