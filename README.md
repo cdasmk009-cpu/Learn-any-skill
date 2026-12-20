@@ -15,14 +15,6 @@ A **general-purpose** skill that works with almost any technical material:
 
 It explains concepts in plain language, teaches the important technical ideas, shows simple runnable code, and helps you build something real with the material.
 
-### 2. `unstoppable-domains-mcp`
-A specialized skill focused on the **Unstoppable Domains MCP API**.
-
-It covers:
-- Domain search and availability
-- Portfolio management (list, filter, detailed info)
-- Marketplace (listings, offers, leads)
-- Beginner-friendly Python helper client
 
 ## Author
 
