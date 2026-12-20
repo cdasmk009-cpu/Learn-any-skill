@@ -30,15 +30,6 @@ MIT License — see [LICENSE](LICENSE)
 ```
 ├── learn-any-repo/
 │   └── SKILL.md
-├── unstoppable-domains-mcp/
-│   ├── SKILL.md
-│   ├── scripts/
-│   │   └── basic_client.py
-│   └── references/
-│       ├── endpoints-overview.md
-│       ├── marketplace.md
-│       ├── portfolio.md
-│       └── schemas.md
 ├── README.md
 ├── LICENSE
 └── CONTRIBUTING.md
